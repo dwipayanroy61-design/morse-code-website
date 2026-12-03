@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MorseCode | Text to Signal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">MORSE<span>CODE.</span></a>
+        <div class="nav-right">
+            <span class="status"><span class="dot"></span> SYSTEM ONLINE</span>
+            <button id="themeBtn" class="theme-btn">☀</button>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">THE UNIVERSAL LANGUAGE OF SIGNALS</p>
+            <h1>Text into <span>signals.</span></h1>
+            <p class="subtitle">
+                Translate your messages into Morse code.
+                Simple, instant and precise.
+            </p>
+        </section>
+
+        <section class="converter">
+
+            <div class="converter-top">
+                <div>
+                    <span class="section-label">01 / CONVERTER</span>
+                    <h2>Translation panel</h2>
+                </div>
+
+                <div class="mode-switch">
+                    <button class="mode-btn active" data-mode="encode">
+                        Text → Morse
+                    </button>
+                    <button class="mode-btn" data-mode="decode">
+                        Morse → Text
+                    </button>
+                </div>
+            </div>
+
+            <div class="workspace">
+
+                <div class="input-panel">
+                    <div class="panel-heading">
+                        <label for="inputText" id="inputLabel">YOUR MESSAGE</label>
+                        <span id="charCount">0 CHARACTERS</span>
+                    </div>
+
+                    <textarea id="inputText" placeholder="Type your message here..." spellcheck="false"></textarea>
+
+                    <button id="clearBtn" class="clear-btn">
+                        Clear input ×
+                    </button>
+                </div>
+
+                <div class="output-panel">
+                    <div class="panel-heading">
+                        <span>TRANSLATED OUTPUT</span>
+                        <span class="live-label">● LIVE</span>
+                    </div>
+
+                    <div id="outputText" class="morse-output">
+                        <span id="morseDisplay"></span>
+                    </div>
+                </div>
+
+                <button id="copyBtn" class="copy-btn">
+                    Copy result ↗
+                </button>
+            </div>
+
+            <div class="audio-panel">
+                <div class="audio-info">
+                    <span class="section-label">02 / AUDIO PLAYER</span>
+                    <h3>Listen to your message</h3>
+                    <p>Convert your Morse output into sound signals.</p>
+                </div>
+
+                <div class="audio-controls">
+                    <button id="playBtn" class="play-btn">
+                        ▶ Play signal
+                    </button>
+
+                    <button id="stopBtn" class="stop-btn" disabled>
+                        ■ Stop
+                    </button>
+
+                    <button id="learningModeBtn" class="stop-btn">
+                        🐢 Slow Learning: ON
+                    </button>
+                </div>
+
+                <div class="speed-control">
+                    <label for="speedRange">PLAYBACK SPEED</label>
+                    <div class="speed-row">
+                        <input type="range" id="speedRange" min="5" max="30" value="15">
+                        <span id="speedValue">15 WPM</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="reference">
+            <div class="reference-heading">
+                <div>
+                    <span class="section-label">03 / REFERENCE</span>
+                    <h2>Morse alphabet</h2>
+                </div>
+                <span class="reference-count">A–Z / 0–9</span>
+            </div>
+
+            <div id="alphabetGrid" class="alphabet-grid"></div>
+        </section>
+
+        <footer>
+            <span>MORSECODE. © 2026</span>
+            <span>BUILT FOR COMMUNICATION.</span>
+        </footer>
+
+    </main>
+    <div id="morsePopup" class="morse-popup">
+        <div class="popup-content">
+            <button id="closePopup" class="popup-close">×</button>
+
+            <h1 id="popupLetter">A</h1>
+            <p id="popupMorse">.-</p>
+
+            <button id="popupPlayBtn">▶ Play Morse</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+<script src="script.js"></script>
+</body>
+
+</html>
